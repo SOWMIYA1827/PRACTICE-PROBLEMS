@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0258-add-digits/) | Easy |
 | [0263-ugly-number](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0263-ugly-number/) | Easy |
 | [0268-missing-number](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0268-missing-number/) | Easy |
+| [0273-integer-to-english-words](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0273-integer-to-english-words/) | Hard |
 | [0279-perfect-squares](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0279-perfect-squares/) | Medium |
 | [0343-integer-break](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0343-integer-break/) | Medium |
 | [0365-water-and-jug-problem](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0365-water-and-jug-problem/) | Medium |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0206-reverse-linked-list](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0206-reverse-linked-list/) | Easy |
 | [0231-power-of-two](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0231-power-of-two/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0273-integer-to-english-words](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0273-integer-to-english-words/) | Hard |
 | [0394-decode-string](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0394-decode-string/) | Medium |
 | [0509-fibonacci-number](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/master/0509-fibonacci-number) |
 ## Memoization
@@ -505,6 +507,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0208-implement-trie-prefix-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0242-valid-anagram](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0242-valid-anagram/) | Easy |
+| [0273-integer-to-english-words](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0273-integer-to-english-words/) | Hard |
 | [0344-reverse-string](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0344-reverse-string/) | Easy |
 | [0383-ransom-note](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0387-first-unique-character-in-a-string/) | Easy |
