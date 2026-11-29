@@ -541,6 +541,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2116-check-if-a-parentheses-string-can-be-valid/) | Medium |
+| [2224-minimum-number-of-operations-to-convert-time](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2224-minimum-number-of-operations-to-convert-time/) | Easy |
 | [2942-find-words-containing-character](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2942-find-words-containing-character/) | Easy |
 | [3019-number-of-changing-keys](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/3019-number-of-changing-keys/) | Easy |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
@@ -747,6 +748,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2029-stone-game-ix](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2029-stone-game-ix/) | Medium |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2116-check-if-a-parentheses-string-can-be-valid/) | Medium |
+| [2224-minimum-number-of-operations-to-convert-time](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2224-minimum-number-of-operations-to-convert-time/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 ## Counting Sort
