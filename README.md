@@ -567,6 +567,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3019-number-of-changing-keys](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/3019-number-of-changing-keys/) | Easy |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3110-score-of-a-string](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/3110-score-of-a-string/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -617,6 +618,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0876-middle-of-the-linked-list](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1898-maximum-number-of-removable-characters](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1898-maximum-number-of-removable-characters/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
