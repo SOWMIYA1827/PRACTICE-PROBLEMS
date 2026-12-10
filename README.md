@@ -311,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0695-max-area-of-island/) | Medium |
 | [0704-binary-search](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0704-binary-search/) | Easy |
 | [0717-1-bit-and-2-bit-characters](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0717-1-bit-and-2-bit-characters/) | Easy |
+| [0720-longest-word-in-dictionary](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0720-longest-word-in-dictionary/) | Medium |
 | [0733-flood-fill](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0733-flood-fill/) | Easy |
 | [0735-asteroid-collision](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0739-daily-temperatures/) | Medium |
@@ -415,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0621-task-scheduler/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0645-set-mismatch/) | Easy |
+| [0720-longest-word-in-dictionary](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0720-longest-word-in-dictionary/) | Medium |
 | [0853-car-fleet](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0853-car-fleet/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1051-height-checker](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1051-height-checker/) | Easy |
@@ -491,6 +493,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0621-task-scheduler/) | Medium |
 | [0645-set-mismatch](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0645-set-mismatch/) | Easy |
 | [0648-replace-words](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0648-replace-words/) | Medium |
+| [0720-longest-word-in-dictionary](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0720-longest-word-in-dictionary/) | Medium |
 | [0771-jewels-and-stones](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0771-jewels-and-stones/) | Easy |
 | [0895-maximum-frequency-stack](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0895-maximum-frequency-stack/) | Hard |
 | [0904-fruit-into-baskets](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0904-fruit-into-baskets/) | Medium |
@@ -550,6 +553,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0657-robot-return-to-origin](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0709-to-lower-case](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0709-to-lower-case/) | Easy |
+| [0720-longest-word-in-dictionary](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0720-longest-word-in-dictionary/) | Medium |
 | [0771-jewels-and-stones](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0771-jewels-and-stones/) | Easy |
 | [0824-goat-latin](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0824-goat-latin/) | Easy |
 | [0844-backspace-string-compare](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0844-backspace-string-compare/) | Easy |
@@ -769,6 +773,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0208-implement-trie-prefix-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0648-replace-words](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0648-replace-words/) | Medium |
+| [0720-longest-word-in-dictionary](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0720-longest-word-in-dictionary/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
