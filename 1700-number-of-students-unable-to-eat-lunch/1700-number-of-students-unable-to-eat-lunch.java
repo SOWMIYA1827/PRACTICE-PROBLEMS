@@ -1,39 +1,38 @@
 class Solution {
     public int countStudents(int[] students, int[] sandwiches) {
-        Queue<Integer> st = new LinkedList<>();
-        Queue<Integer> fd = new LinkedList<>();
+        int zero = 0 ;
+        int one = 0;
+        
+        int n = students.length ;
 
-        int l = students.length;
-
-        for(int i=0 ; i<l ; i++){
-            st.add(students[i]);
-            fd.add(sandwiches[i]);
-        }
-
-        int count = 0 ;
-
-        while(!fd.isEmpty()){
-           int n = st.peek();
-           int m = fd.peek();
-
-           if(n == m){
-            st.poll();
-            fd.poll();
-            count = 0 ;
-           }
-           else{
-            int insert = st.poll();
-            st.add(insert);
-
-            count++;
-
-            if(count == st.size()){
-                break ;
+        for(int i=0 ; i<n ; i++){
+            if(students[i] == 0){
+                zero++;
             }
-           
-           }
+            else{
+                one++;
+            }
         }
 
-        return st.size();
+        for(int i=0 ; i<n ; i++){
+            if(sandwiches[i] == 0){
+
+                if(zero == 0){
+                    return one ;
+                }
+
+                zero--;
+            }
+            else{
+
+                if(one == 0){
+                    return zero ;
+                }
+
+                one--;
+            }
+        }
+
+        return 0 ;
     }
 }
