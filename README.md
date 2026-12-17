@@ -906,6 +906,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0872-leaf-similar-trees](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0872-leaf-similar-trees/) | Easy |
 | [0993-cousins-in-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -941,6 +942,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0993-cousins-in-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1020-number-of-enclaves](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1020-number-of-enclaves/) | Medium |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2596-check-knight-tour-configuration/) | Medium |
 ## Binary Tree
@@ -975,6 +977,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0872-leaf-similar-trees](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0872-leaf-similar-trees/) | Easy |
 | [0993-cousins-in-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -1003,6 +1006,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1020-number-of-enclaves/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2596-check-knight-tour-configuration/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
