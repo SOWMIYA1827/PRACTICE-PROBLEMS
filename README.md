@@ -904,6 +904,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0701-insert-into-a-binary-search-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0872-leaf-similar-trees/) | Easy |
+| [0993-cousins-in-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Depth-First Search
@@ -937,6 +938,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0733-flood-fill/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0872-leaf-similar-trees/) | Easy |
+| [0993-cousins-in-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1020-number-of-enclaves](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1020-number-of-enclaves/) | Medium |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
@@ -971,6 +973,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0701-insert-into-a-binary-search-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0872-leaf-similar-trees/) | Easy |
+| [0993-cousins-in-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Breadth-First Search
@@ -996,6 +999,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0637-average-of-levels-in-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0695-max-area-of-island](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0733-flood-fill/) | Easy |
+| [0993-cousins-in-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [0994-rotting-oranges](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1020-number-of-enclaves/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
