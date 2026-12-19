@@ -384,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
+| [2255-count-prefixes-of-a-given-string](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [2256-minimum-average-difference](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2256-minimum-average-difference/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -597,6 +598,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2116-check-if-a-parentheses-string-can-be-valid/) | Medium |
 | [2185-counting-words-with-a-given-prefix](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2224-minimum-number-of-operations-to-convert-time/) | Easy |
+| [2255-count-prefixes-of-a-given-string](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [2942-find-words-containing-character](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2942-find-words-containing-character/) | Easy |
 | [3019-number-of-changing-keys](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/3019-number-of-changing-keys/) | Easy |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
