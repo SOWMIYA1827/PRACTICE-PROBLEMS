@@ -357,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1413-minimum-value-to-get-positive-step-by-step-sum/) | Easy |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [1470-shuffle-the-array](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1470-shuffle-the-array/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1480-running-sum-of-1d-array/) | Easy |
@@ -439,6 +440,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1268-search-suggestions-system](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1268-search-suggestions-system/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [1552-magnetic-force-between-two-balls](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2974-minimum-number-game](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/2974-minimum-number-game/) | Easy |
@@ -522,6 +524,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [1487-making-file-names-unique](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1487-making-file-names-unique/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1695-maximum-erasure-value](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1695-maximum-erasure-value/) | Medium |
