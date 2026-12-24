@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0268-missing-number/) | Easy |
 | [0273-integer-to-english-words](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0273-integer-to-english-words/) | Hard |
 | [0279-perfect-squares](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0279-perfect-squares/) | Medium |
+| [0319-bulb-switcher](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0319-bulb-switcher/) | Medium |
 | [0343-integer-break](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0343-integer-break/) | Medium |
 | [0365-water-and-jug-problem](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0365-water-and-jug-problem/) | Medium |
 | [0367-valid-perfect-square](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0367-valid-perfect-square/) | Easy |
@@ -1288,4 +1289,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0146-lru-cache/) | Medium |
 | [0460-lfu-cache](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0460-lfu-cache/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
