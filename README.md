@@ -530,6 +530,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0648-replace-words](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0648-replace-words/) | Medium |
 | [0720-longest-word-in-dictionary](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0720-longest-word-in-dictionary/) | Medium |
 | [0771-jewels-and-stones](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0771-jewels-and-stones/) | Easy |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0895-maximum-frequency-stack](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0895-maximum-frequency-stack/) | Hard |
 | [0904-fruit-into-baskets](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0930-binary-subarrays-with-sum/) | Medium |
@@ -952,6 +953,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0700-search-in-a-binary-search-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0872-leaf-similar-trees/) | Easy |
 | [0993-cousins-in-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
@@ -990,6 +992,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0637-average-of-levels-in-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0695-max-area-of-island](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0733-flood-fill/) | Easy |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0872-leaf-similar-trees/) | Easy |
 | [0993-cousins-in-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1020-number-of-enclaves](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1020-number-of-enclaves/) | Medium |
@@ -1030,6 +1033,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0700-search-in-a-binary-search-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0872-leaf-similar-trees/) | Easy |
 | [0993-cousins-in-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
@@ -1060,6 +1064,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0637-average-of-levels-in-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0695-max-area-of-island](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0733-flood-fill/) | Easy |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0993-cousins-in-binary-tree](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [0994-rotting-oranges](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/SOWMIYA1827/PRACTICE-PROBLEMS/tree/main/1020-number-of-enclaves/) | Medium |
